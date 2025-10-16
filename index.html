@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🎥 Tus peliculas</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <div class="logo">🎥 <span>Tus peliculas</span></div>
+    <div class="controls">
+      <input type="text" id="movieInput" placeholder="Buscar película o serie...">
+      <select id="tipo">
+        <option value="">Todo</option>
+        <option value="movie">Películas</option>
+        <option value="series">Series</option>
+      </select>
+      <input type="number" id="anio" placeholder="Año" min="1900" max="2025">
+      <select id="orden">
+        <option value="default">Ordenar</option>
+        <option value="asc">Año ↑</option>
+        <option value="desc">Año ↓</option>
+      </select>
+      <button id="buscarBtn">🔍</button>
+      <button id="randomBtn">🎲</button>
+      <button id="favoritosBtn">⭐</button>
+      <button id="modoBtn">🌙</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="resultados">
+      <h2 id="tituloSeccion">Películas destacadas</h2>
+      <div id="galeria"></div>
+    </section>
+  </main>
+
+  <div id="modal" class="hidden">
+    <div id="modal-content">
+      <span id="cerrarModal">&times;</span>
+      <div id="detalle"></div>
+    </div>
+  </div>
+
+  <footer>
+    <p>Desarrollado con OMDb API & YouTube</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
